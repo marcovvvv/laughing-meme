@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Didacmed | Ingeniería de Protección</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #003366;
+            --secondary: #0055a4;
+            --accent: #00d4ff;
+            --text: #333;
+            --light: #f4f7f9;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: #fff;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .badge {
+            background: var(--accent);
+            color: var(--primary);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        h1 { font-size: 3rem; margin: 10px 0; }
+        h2 { color: var(--primary); border-bottom: 2px solid var(--accent); display: inline-block; margin-bottom: 30px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .norm-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .norm-list li {
+            background: white;
+            margin-bottom: 10px;
+            padding: 15px;
+            border-left: 5px solid var(--secondary);
+            border-radius: 5px;
+            font-weight: 600;
+        }
+
+        .specs {
+            background: var(--primary);
+            color: white;
+            padding: 60px 20px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <span class="badge">Ingeniería UPS</span>
+    <h1>CASE DIDACMED</h1>
+    <p>Protección estructural de alta precisión para dispositivos médicos.</p>
+</header>
+
+<div class="container">
+    
+    <section>
+        <h2>Arquitectura y Diseño</h2>
+        <p>El diseño del case Didacmed no es solo estético; es una pieza de ingeniería optimizada para el entorno médico y cotidiano. Utilizando <strong>Autodesk Inventor</strong>[cite: 7], hemos creado una carcasa que garantiza el ajuste perfecto y la durabilidad a largo plazo.</p>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Precisión Milimétrica</h3>
+                <p>Aplicamos la norma <strong>ISO 286</strong> para asegurar tolerancias lineales exactas, permitiendo un ensamblaje perfecto entre la carcasa y la electrónica interna[cite: 21, 22].</p>
+            </div>
+            <div class="card">
+                <h3>Seguridad Crítica</h3>
+                <p>Mantenemos una separación segura de <strong>5 mm</strong> entre la PCB y la estructura exterior siguiendo los estándares <strong>IPC-2221</strong>[cite: 26, 27].</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="specs">
+        <h2>Resistencia Inigualable</h2>
+        <p>Sometimos nuestro diseño a pruebas de carga reales con el equipo <strong>AGS X 300</strong>[cite: 36, 39].</p>
+        <div class="grid" style="color: white;">
+            <div>
+                <h3>700 KG</h3>
+                <p>Resistencia Vertical </p>
+            </div>
+            <div>
+                <h3>400 KG</h3>
+                <p>Resistencia Horizontal </p>
+            </div>
+            <div>
+                <h3>6000 N</h3>
+                <p>Punto Crítico de Cedencia [cite: 46]</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Seguridad y Normativas</h2>
+        <p>Para que un producto sea comercializable, la seguridad del usuario es lo primero. El Case Didacmed cumple con rigurosos estándares internacionales:</p>
+        
+        <ul class="norm-list">
+            <li><strong>IEC 60093:</strong> Resistencia volumétrica de 1,6 TΩ, garantizando un aislamiento total[cite: 60, 67].</li>
+            <li><strong>IEC 60243-1:</strong> Soporta campos eléctricos de hasta 5 kV/mm sin ruptura[cite: 72, 75].</li>
+            <li><strong>IEC 62368-1:</strong> Protección contra choques eléctricos con corrientes de fuga despreciables (27,2 nA)[cite: 80, 82].</li>
+            <li><strong>ISO 178:</strong> Validación de rigidez mecánica con paredes de 2 mm de espesor[cite: 33, 35].</li>
+            <li><strong>ISO 4589-2:</strong> Evaluación de seguridad térmica y resistencia a la inflamación[cite: 53, 58].</li>
+        </ul>
+    </section>
+
+    <section class="card" style="border: 2px solid var(--accent);">
+        <h2>Conclusión de Producto</h2>
+        <p>El PLA seleccionado ofrece una resistencia a la compresión de <strong>70-80 MPa</strong>[cite: 11, 101]. Gracias a su elevada rigidez inicial y comportamiento frágil controlado, el case actúa como un escudo rígido que protege la placa electrónica de cualquier deformación externa significativa[cite: 41, 48, 100].</p>
+    </section>
+
+</div>
+
+<div class="footer">
+    <p>Proyecto Didacmed - Universidad Politécnica Salesiana [cite: 1, 2]</p>
+    <p>Marco Vasquez | Richard Borja | 2025-2026 [cite: 4, 5, 6]</p>
+</div>
+
+</body>
+</html>
